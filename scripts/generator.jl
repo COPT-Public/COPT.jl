@@ -46,7 +46,12 @@ function get_sha256(pkgpath::AbstractString)
 end
 
 function get_tree_sha1(pkgpath::AbstractString)
-    return Tar.tree_hash(IOBuffer(Inflate.inflate_gzip(pkgpath)))
+    # Skip empty directories: Pkg verifies an installed artifact with git tree
+    # semantics, which ignore them (same as Gurobi_jll's update_artifacts.jl).
+    return Tar.tree_hash(
+        IOBuffer(Inflate.inflate_gzip(pkgpath));
+        skip_empty = true,
+    )
 end
 
 quote_string(s::AbstractString) = "\"$s\""
