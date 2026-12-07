@@ -1,50 +1,50 @@
 [[copt]]
 arch = "aarch64"
 os = "linux"
-git-tree-sha1 = "0070aa33046a4accd6384262e937c094c9be5d03"
+git-tree-sha1 = "04fbf7f2fc39b0190c628f9db2dde64bc5090271"
 lazy = true
 
     [[copt.download]]
-    url = "https://pub.shanshu.ai/download/copt/8.0.6/aarch64/CardinalOptimizer-8.0.6-aarch64_lnx.tar.gz"
-    sha256 = "6ecc43259e1b53322140ed569c8185b1737eab03dda63e95745795636fbf3d60"
+    url = "https://pub.shanshu.ai/download/copt/9.0.1/aarch64/CardinalOptimizer-9.0.1-aarch64_lnx.tar.gz"
+    sha256 = "636cc87c82ea3a2ea1fb8d12fa64fe3df11de3258606f77a6c7d01f60b20140d"
 
 [[copt]]
 arch = "aarch64"
 os = "macos"
-git-tree-sha1 = "8771c204e3e44a528771d0182b25b574f1bffcf8"
+git-tree-sha1 = "920d033b5c8ae0834673ddfd045243d8ec1b15bf"
 lazy = true
 
     [[copt.download]]
-    url = "https://pub.shanshu.ai/download/copt/8.0.6/osx64/CardinalOptimizer-8.0.6-universal_mac.tar.gz"
-    sha256 = "25c92dbf4732960e70a13ae51ba5827097e68dfbd82f90deece7f2c373bd214f"
+    url = "https://pub.shanshu.ai/download/copt/9.0.1/osx64/CardinalOptimizer-9.0.1-universal_mac.tar.gz"
+    sha256 = "eb50e51d786a33ea5f328d6104d84321c385abb4ae2678bf9b7edc8cb889e082"
 
 [[copt]]
 arch = "x86_64"
 os = "linux"
-git-tree-sha1 = "61eb11e77b42b48e70fc991e594f5212ac16ebb6"
+git-tree-sha1 = "6dd490e585da4a974a271a2e6bd66e58cd3348c8"
 lazy = true
 
     [[copt.download]]
-    url = "https://pub.shanshu.ai/download/copt/8.0.6/linux64/CardinalOptimizer-8.0.6-lnx64.tar.gz"
-    sha256 = "d55409061bc12392669e0c61e5e872e0444767f82abc7b83a983be5f6a017420"
+    url = "https://pub.shanshu.ai/download/copt/9.0.1/linux64/CardinalOptimizer-9.0.1-lnx64.tar.gz"
+    sha256 = "d2314e13c453d7250afbfaa08ca50b3cbb3e52c3327676205cd79527c6e5e928"
 
 [[copt]]
 arch = "x86_64"
 os = "macos"
-git-tree-sha1 = "8771c204e3e44a528771d0182b25b574f1bffcf8"
+git-tree-sha1 = "920d033b5c8ae0834673ddfd045243d8ec1b15bf"
 lazy = true
 
     [[copt.download]]
-    url = "https://pub.shanshu.ai/download/copt/8.0.6/osx64/CardinalOptimizer-8.0.6-universal_mac.tar.gz"
-    sha256 = "25c92dbf4732960e70a13ae51ba5827097e68dfbd82f90deece7f2c373bd214f"
+    url = "https://pub.shanshu.ai/download/copt/9.0.1/osx64/CardinalOptimizer-9.0.1-universal_mac.tar.gz"
+    sha256 = "eb50e51d786a33ea5f328d6104d84321c385abb4ae2678bf9b7edc8cb889e082"
 
 [[copt]]
 arch = "x86_64"
 os = "windows"
-git-tree-sha1 = "c909a1d9df486067228f8555e5a1da07a17990ed"
+git-tree-sha1 = "07497b13538cf064a608a5dfbfebf6acf46a44b4"
 lazy = true
 
     [[copt.download]]
-    url = "https://pub.shanshu.ai/download/copt/8.0.6/win64/CardinalOptimizer-8.0.6-win64.tar.gz"
-    sha256 = "876f26191a94ec92eb56272affd6d72492612982623271b3a572e3f8f009024f"
+    url = "https://pub.shanshu.ai/download/copt/9.0.1/win64/CardinalOptimizer-9.0.1-win64.tar.gz"
+    sha256 = "fbe96fc92b74338ffc29001fc7ef977e64d95a59c6434697b81a885b7d60972e"
 

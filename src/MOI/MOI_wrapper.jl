@@ -141,7 +141,19 @@ mutable struct Env
         p_ptr = Ref{Ptr{copt_env}}(C_NULL)
         ret = COPT_CreateEnv(p_ptr)
         if ret != COPT_RETCODE_OK
-            error("COPT error $ret: Unable to create COPT environment.")
+            msg = ""
+            if p_ptr[] != C_NULL
+                buffer = zeros(Cchar, COPT_BUFFSIZE)
+                if COPT_GetLicenseMsg(p_ptr[], buffer, length(buffer)) ==
+                   COPT_RETCODE_OK
+                    msg = strip(unsafe_string(pointer(buffer)))
+                end
+                COPT_DeleteEnv(p_ptr)
+            end
+            error(
+                "COPT error $ret: Unable to create COPT environment." *
+                (isempty(msg) ? "" : "\n$msg"),
+            )
         end
         env = new(p_ptr[], false, 0)
         finalizer(env) do e
